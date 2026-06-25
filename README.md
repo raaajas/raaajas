@@ -1,62 +1,105 @@
-# Hello World! I'm Raajas Nandedkar 👋
+# Raajas Nandedkar
 
-I am an Information Technology student at Savitribai Phule Pune University (SPPU), passionate about software engineering, data science, and artificial intelligence. I enjoy building production-style web applications, machine learning pipelines, and explore agentic workflows.
-
----
-
-### 💻 Technologies & Tools
-
-Here are the technologies, languages, and tools I work with:
-
-| Category | Badges |
-| :--- | :--- |
-| **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
-| **Backend & Cloud** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white) |
-| **Data Science & ML** | ![Scikit-Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white) |
-| **Dev Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub CLI](https://img.shields.io/badge/GitHub_CLI-2088FF?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white) |
+**AI/ML, Generative AI, and Agentic AI Engineer**  
+📍 Pune, India | [LinkedIn](https://www.linkedin.com/in/raajas-nandedkar/) | [GitHub](https://github.com/raaajas) | raajasnandedkar@gmail.com
 
 ---
 
-### 🚀 Highlighted Projects
+## 💻 Professional Summary
 
-Here are some of my top projects:
-
-*   ✈️ **[SkyWings Flight Assistant](https://github.com/raaajas/skywings-flight-assistant)**
-    *   **Description**: A production-grade airline AI agent interface. Users can search flights, book seats, cancel trips, and query airline policy using natural language.
-    *   **Tech Stack**: React (Vite, TS, Tailwind CSS) + Firebase (Auth, Firestore, Cloud Functions) + Gemini.
-    *   **Key Feature**: Self-healing local backend SSH tunnel syncing with Cloud Firestore, allowing live-hosted frontends to interact with local servers for $0 hosting costs.
-
-*   🚗 **[Vehicle Affordability Index](https://github.com/raaajas/Vehicle-Affordability-Index)**
-    *   **Description**: A Machine Learning project utilizing Logistic Regression to predict whether a vehicle is affordable for an individual based on their credit score, annual income, age, and price.
-    *   **Tech Stack**: Python, Scikit-Learn, Pandas, NumPy, Matplotlib.
-    *   **Key Feature**: Interactive classification boundaries visualized dynamically to explain the decision-making process.
-
-*   📚 **[SE IT DSA Programs](https://github.com/raaajas/se-it-dsa)**
-    *   **Description**: Structured collection of Data Structures & Algorithms lab programs for the Savitribai Phule Pune University (SPPU) Second Year Information Technology curriculum.
-    *   **Tech Stack**: C, C++.
-    *   **Key Feature**: Detailed implementation of essential structures (BST, Circular Queue, Expression Trees, Threaded Binary Trees, MST, Dijkstra's).
+I am an Information Technology student at Savitribai Phule Pune University (SPPU) specializing in **Generative AI, Agentic AI, and Machine Learning**. My experience spans building autonomous tool-calling agents, multimodal RAG pipelines, and end-to-end ML classification models. I focus on bridging the gap between cutting-edge LLMs and scalable backend/cloud architectures.
 
 ---
 
-### 📊 GitHub Statistics
+## 🛠️ Technical Expertise
+
+### Generative AI & Agentic Systems
+*   **Architectures**: Agentic Workflows, Tool-Calling, Autonomous Planning & Tool Orchestration, Multimodal RAG
+*   **Frameworks & APIs**: LangChain, Vertex AI, Dialogflow CX, OpenAI API, Gemini API (`@google/genai`)
+*   **Embeddings & Search**: Vector retrieval, vector databases, custom semantic cache layers
+
+### Machine Learning & Analytics
+*   **Algorithms**: Logistic Regression, K-Means Clustering, CNNs, Classification/Regression models
+*   **Libraries**: Scikit-Learn, TensorFlow, OpenCV, MediaPipe, Pandas, NumPy, Matplotlib, Seaborn
+*   **Competencies**: Strict Featurization Ordering, Imputation & Data Cleaning, Model Evaluation (Confusion Matrices, ROC-AUC)
+
+### Cloud & Database Engineering
+*   **Cloud Platforms**: Google Cloud Platform (GCP) (Cloud Run, Vertex AI, BigQuery), SAP BTP, Firebase
+*   **Databases**: PostgreSQL, MongoDB, Firestore (Transactional/NoSQL), MySQL
+
+### DevOps & Tools
+*   **DevOps**: Docker, Azure DevOps, Git, GitHub CLI
+*   **APIs & Backends**: FastAPI, Flask, Express, Node.js, REST APIs
+
+---
+
+## 💼 Professional Experience
+
+### **Thynk Tech India Ltd.** — *AI/ML Intern* (Nov 2025 – Apr 2026)
+*   **Multi-Destination Route Recommendations**: Built a multi-destination detection model utilizing trip pattern analysis with **92% accuracy** (a 15% increase over baseline).
+*   **Context-Aware Recommendations**: Enhanced LLM recommendation logic using structured output contexts, yielding a **55% increase in user engagement**.
+*   **LangChain Enterprise RAG**: Developed a LangChain-based RAG chatbot with vector retrieval handling **100+ queries/day** under **<1 second latency**.
+*   **Deployment & Cloud**: Deployed ML/RAG services using **FastAPI** with integration on **SAP BTP** and **Azure DevOps**.
+
+### **Yoobee Tech LLP** — *AI/ML and Cloud Intern* (Oct 2024 – Jan 2025)
+*   **Alert Summarization**: Built GCP-integrated data pipelines using the **OpenAI API** to summarize device alerts.
+*   **IoT RAG Chatbot**: Developed a LangChain-based RAG chatbot to query and answer questions over IoT data.
+*   **Search & Retrieval**: Implemented vector search and embeddings to automate internal support workflows.
+*   **Serverless Deployment**: Deployed services on GCP using **Cloud Run** and **Firebase**.
+
+### **Agivant Technologies India Ltd.** — *SEP Summer Intern* (Jun 2024 – Aug 2024)
+*   **Flight-Booking Chatbot**: Designed and built an automated conversational agent using **Dialogflow CX**, **Vertex AI**, and custom prompt engineering.
+*   **RAG Query Pipeline**: Developed Python & BigQuery pipelines for RAG-based travel policy query retrieval.
+*   **Intent Matching**: Enhanced chatbot accuracy by **40%** by optimizing LangChain pipelines and embeddings.
+*   **Clustering**: Applied **K-Means clustering** on query patterns to analyze and optimize user intent flows.
+
+---
+
+## 🚀 Key Projects
+
+### ✈️ **[SkyWings AI (Agentic Assistant)](https://github.com/raaajas/skywings-flight-assistant)**
+An autonomous, tool-calling Agentic AI assistant that orchestrates multi-turn reasoning to handle flight search, booking, and policy lookups.
+*   **Agent Architecture**: Built with **Gemini 2.5 Flash**, orchestrating custom tools (flight database access, seat decrementing, cancellations).
+*   **Zero-Read RAG Cache**: Engineered a global, in-memory cache of policy documents reducing Firestore reads to zero and optimizing latency.
+*   **Self-Healing SSH Tunnel**: Programmed an autonomous synchronization script that establishes local SSH reverse-tunnels and dynamically updates Cloud Firestore API configurations.
+*   *Stack: React, TypeScript, Node.js, Firebase, Gemini API, Express*
+
+### 🚗 **[Vehicle Affordability Index (ML Pipeline)](https://github.com/raaajas/Vehicle-Affordability-Index)**
+A supervised machine learning classification pipeline to evaluate vehicle purchase affordability.
+*   **ML Pipeline**: Built with strict train-test featurization boundaries using **Scikit-Learn**.
+*   **Model Accuracy**: Reached **96.00% classification accuracy** on test sets.
+*   *Stack: Python, Pandas, NumPy, Scikit-Learn, Matplotlib*
+
+### 🤟 **UNMUTE.AI (Gesture Recognition)**
+Real-time gesture-based sign language translation system.
+*   **Model Training**: Built a classification model achieving **94.00% accuracy** across 26 ASL gestures.
+*   **Inference**: Serialized the pipeline via Pickle for lightweight, real-time inference.
+*   *Stack: Python, OpenCV, MediaPipe, Scikit-Learn, TensorFlow*
+
+---
+
+## 🏆 Achievements & Credentials
+
+*   🏅 **International Gold Medalist**: Taekwondo Championship (Goa, July 2024)
+*   💻 **HackerRank Certified**: 5-Star in SQL and Python
+*   🎓 **Google Cloud Facilitator**: Achieved GCP Facilitator Milestone for Google Developer Student Club (GDSC) (2024-25)
+*   🚀 **Hackathons**: Finalist in 8 National-Level Hackathons (including top-tier IIITs & NITs)
+*   🎭 **Cultural Head**: Firodiya Karandak (2022-26) – Led theatrical production and live music arrangements
+*   🎤 **Curation Head**: TEDxPCCOER (2024-25)
+
+---
+
+## 📊 GitHub Profile Overview
 
 <div align="center">
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=raaajas&show_icons=true&theme=tokyonight&count_private=true" alt="Raajas's GitHub stats" height="190" />
+        <img src="https://github-readme-stats.vercel.app/api?username=raaajas&show_icons=true&theme=nord&count_private=true&hide_title=true&border_color=e5e9f0" alt="Raajas's GitHub stats" height="150" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raaajas&layout=compact&theme=tokyonight" alt="Top Langs" height="190" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raaajas&layout=compact&theme=nord&hide_title=true&border_color=e5e9f0" alt="Top Langs" height="150" />
       </td>
     </tr>
   </table>
 </div>
-
----
-
-### 📧 Get in Touch
-
-*   **Email**: [raajasnandedkar@gmail.com](mailto:raajasnandedkar@gmail.com)
-*   **GitHub**: [@raaajas](https://github.com/raaajas)
