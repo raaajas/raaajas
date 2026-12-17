@@ -57,6 +57,20 @@ I am an Information Technology student at Savitribai Phule Pune University (SPPU
 
 ## 🚀 Key Projects
 
+### 🧾 **[Faktura, EU Invoice Compliance Agent](https://faktura-six.vercel.app)** (live demo)
+An AI agent that checks supplier invoices against EU rules before they are paid.
+*   **Privacy first**: Masks IBANs, emails and phone numbers before any model sees the invoice.
+*   **Compliance checks**: Validates VAT IDs, VAT rates for all 27 EU countries, mandatory invoice fields and totals.
+*   **Electronic invoices**: Builds a Peppol or XRechnung invoice and drafts a correction request in the supplier's language.
+*   *Code is private; happy to walk through it on a call.*
+
+### 💬 **[Wasla, WhatsApp Booking Agent for Gulf Businesses](https://wasla-taupe.vercel.app)** (live demo)
+An AI agent that answers a clinic, salon or real estate broker's WhatsApp in English and Arabic.
+*   **Bookings**: Books, moves and cancels appointments without double bookings.
+*   **Leads**: Scores property leads as hot, warm or cold.
+*   **Handoff**: Passes urgent or upset customers to a person.
+*   *Code is private; happy to walk through it on a call.*
+
 ### ✈️ **[SkyWings AI (Agentic Assistant)](https://github.com/raaajas/skywings-flight-assistant)**
 An autonomous, tool-calling Agentic AI assistant that orchestrates multi-turn reasoning to handle flight search, booking, and policy lookups.
 *   **Agent Architecture**: Built with **Gemini 2.5 Flash**, orchestrating custom tools (flight database access, seat decrementing, cancellations).
